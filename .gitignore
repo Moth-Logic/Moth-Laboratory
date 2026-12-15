@@ -44,7 +44,7 @@ Thumbs.db
 *.bak
 
 # Byte Cat save file (written next to the script)
-Lua Sandbox/Byte/bytecat_save.txt
+projects/lua/byte-cat/bytecat_save.txt
 
 # Agent/tool metadata (not project code)
 /.freebuff/
